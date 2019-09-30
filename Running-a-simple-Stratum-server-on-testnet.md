@@ -73,7 +73,7 @@ CKPOOL will listen on port 3333 as a `stratum+tcp://` endpoint.
 
 ## Test with CPU miner
 
-See installation instructions [here](CPU-mining-on-testnet).
+See CPU miner installation instructions [here](CPU-mining-on-testnet).
 
 ```
 cd cpuminer-multi
