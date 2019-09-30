@@ -8,7 +8,7 @@ Instructions in [INSTALL.md](https://github.com/bitcoinroyale/bitcoinroyale/blob
 
 ```shell
 sudo apt-get install build-essential yasm libpq-dev libgsl-dev autoconf automake libtool
-git clone https://github.com/ianduoteli/ckpool
+git clone https://github.com/bitcoinroyale/ckpool
 cd ckpool
 ./autogen.sh
 ./configure --without-ckdb
