@@ -1,4 +1,4 @@
-Bitcoin Royale uses the same hash algorithm like Bitcoin (SHA256) and therefore can use the same mining equipment. CPU mining may work in the early early days of the network but will quickly become irrelevant.
+Bitcoin Royale uses the same hash algorithm as Bitcoin (SHA256) and therefore can use the same mining equipment. CPU mining may work in the early early days of the network but will quickly become irrelevant.
 
 Roughly speaking, CPU mining can produce a few MH (mega-hash/sec), GPU mining can produce a few GH (giga-hash/sec) and ASIC mining can produce a few TH (tera-hash/sec). Each family is about x1000 as powerful as the previous.
 
