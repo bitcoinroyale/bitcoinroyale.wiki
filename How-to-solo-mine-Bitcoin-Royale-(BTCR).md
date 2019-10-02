@@ -115,8 +115,8 @@ To connect a GPU or ASIC that is found remotely, use a rental service like [mini
 stratum+tcp://<SERVER-IP>:3333
 ```
 
-Notice that the rental services will provide you with the ideal difficulty value to place as `<DIFFICULTY>` in `ckpool.conf`.
+Notice that the rental service will provide you with the ideal difficulty value to place as `<DIFFICULTY>` in `ckpool.conf` from earlier.
 
-Also notice that your Stratum server can host multiple miner concurrently.
+Also notice that your Stratum server can host more than one miner at the same time.
 
 ## Happy mining!
