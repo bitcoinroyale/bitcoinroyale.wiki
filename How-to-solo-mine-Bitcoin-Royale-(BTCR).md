@@ -6,7 +6,7 @@ Roughly speaking, CPU mining can produce a few MH (mega-hash/sec), GPU mining ca
 
 Make sure you have a Bitcoin Royale wallet [installed](https://github.com/bitcoinroyale/bitcoinroyale/wiki/How-to-run-a-Bitcoin-Royale-wallet).
 
-For privacy and security reasons it's recommended to mine to multiple addresses (Satoshi's original solo miner worked this way and mined each block to a different address). Create multiple addresses with this simple perl script:
+For privacy and security reasons it's recommended to mine to multiple addresses (Satoshi's original solo miner worked this way and mined each block to a different address). Create multiple addresses that will receive the block rewards with this simple perl script:
 
 ```perl
 for ($i = 0 ; $i < 5000 ; $i++) {
