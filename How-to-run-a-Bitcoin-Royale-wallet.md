@@ -51,6 +51,8 @@ Command line arguments are similar to `bitcoin-qt` and are shown when running `b
 
 ## Wallet configuration
 
+```shell
 ~/.broyale/broyale.conf
+```
 
 All command line arguments can be specified inside the configuration file. This is similar to `bitcoin.conf`
