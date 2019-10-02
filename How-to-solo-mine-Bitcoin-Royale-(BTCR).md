@@ -109,7 +109,7 @@ cd cgminer
 ./cgminer -o stratum+tcp://<SERVER-IP>:3333 -u hardware_miner -p whatever
 ```
 
-To connect a GPU or ASIC that is found remotely, use a rental service like [miningrigrentals.com](https://miningrigrentals.com) or [nicehash.com](https://nicehash.com) and specify the following mining pool endpoint:
+To connect a GPU or ASIC that is found remotely, use a rental service like [miningrigrentals.com](https://miningrigrentals.com) or [nicehash.com](https://nicehash.com) and specify the rig type to be `Sha256` and the following mining pool endpoint:
 
 ```
 stratum+tcp://<SERVER-IP>:3333
