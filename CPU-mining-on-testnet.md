@@ -46,3 +46,5 @@ Must be connected to at least one node in order to mine.
 cd cpuminer-multi
 ./cpuminer --algo=sha256d --coinbase-addr=<ADDRESS> --url=http://127.0.0.1:18332 --userpass=bruser:brpassword
 ```
+
+> **Important:** This no longer works exactly as described since segwit is enabled in Bitcoin Royale from the first block and cpuminer-multi does not support segwit. To perform CPU mining, you must use a Stratum server to mediate between the CPU miner and the node. The Stratum server will add segwit support. See instructions [here](https://github.com/bitcoinroyale/bitcoinroyale/wiki/Running-a-Stratum-server-on-testnet).
